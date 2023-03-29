@@ -1,1 +1,1 @@
-Repositorio creado por Daniel Valero Peña.Todos los derechos reservadors para indra
+Repositorio creado por Daniel Valero Peña.Todos los derechos reservados para indra
